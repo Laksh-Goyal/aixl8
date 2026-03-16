@@ -1,0 +1,190 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* font-family: 'Playfair Display', serif; */
+html {
+
+
+  scroll-behavior: smooth;
+  font-family: 'MonaspaceNeo', sans-serif;
+
+}
+
+.MonaspaceNeo {
+  font-family: 'MonaspaceNeo', sans-serif;
+}
+
+/* Базовое подключение шрифтов в проект */
+/* body {
+    font-family: 'MonaspaceNeo', sans-serif;
+} */
+
+html,
+body,
+#__nuxt,
+main,
+.page {
+  height: 100%;
+  min-height: 100vh;
+
+}
+
+
+.main-content {
+  min-height: 100vh;
+}
+
+
+html.fixed-html {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  /* Добавьте дополнительные стили по вашему усмотрению */
+  overflow: hidden;
+}
+
+body.modal-open {
+  overflow: hidden !important;
+}
+
+.container {
+  padding-left: 1rem;
+  padding-right: 1rem;
+}
+
+.page-enter-active,
+.page-leave-active {
+  transition: all 0.4s;
+}
+
+.page-enter-from,
+.page-leave-to {
+  opacity: 0;
+  filter: blur(1rem);
+}
+
+
+
+body {
+  background: linear-gradient(90deg,
+      #1f3b1d 0%,
+      #1f3b1d 40%,
+      #0e1a0c 100%)
+}
+
+
+.inter {
+  font-family: 'Inter', sans-serif;
+}
+
+.t {
+  font-weight: 800;
+  font-family: "Montserrat", sans-serif;
+
+  line-height: 110%;
+  font-size: 10vw;
+}
+
+.pd {}
+
+.medt {
+  font-weight: 700;
+  font-size: 7.5vw;
+  line-height: 130%;
+}
+
+.medstit {
+  font-size: 30px;
+}
+
+.mintit {
+  font-size: 38px;
+  line-height: 105%;
+}
+
+.sub {
+  line-height: 180%;
+  font-size: 15px;
+}
+
+.plr {
+  padding: 0 1rem;
+}
+
+.mlr {
+  margin: 0 1rem;
+}
+
+.mins {
+  line-height: 160%;
+  font-size: 13px;
+}
+
+.meds {
+  letter-spacing: 0px;
+  font-size: 15px;
+}
+
+.contacts {
+  font-weight: 700;
+  font-size: 22px;
+}
+
+@media (min-width: 640px) {
+  .t {
+    font-size: 80px;
+  }
+
+  .medt {
+    font-size: 40px;
+  }
+
+  .mintit {
+    font-size: 5.2vw;
+  }
+
+  .medstit {
+    font-size: 4vw;
+    line-height: 100%;
+  }
+
+  .sub {
+    line-height: 170%;
+    font-size: 15px;
+  }
+
+  .meds {
+    font-size: 1.3vw;
+  }
+
+  .mins {
+    line-height: 140%;
+    font-size: 1.1vw;
+  }
+
+  .plr {
+    padding: 0 5rem;
+  }
+
+  .mlr {
+    margin: 0 5rem;
+  }
+}
+
+@media (min-width: 1024px) {
+  .medt {
+    font-size: 58px;
+  }
+}
+
+.dialog {
+  background: rgb(28, 138, 158);
+  background: linear-gradient(133deg,
+      rgb(18, 100, 114) 0%,
+      rgb(35, 18, 68) 50%,
+      rgb(17, 12, 22) 100%);
+}

@@ -1,0 +1,304 @@
+{
+    "menu": {
+        "about": "About",
+        "advisoryBoard": "Advisory Board",
+        "reviews": "Reviews",
+        "membership": "Membership & Pricing",
+        "blog": "Blog",
+        "contact": "Contact"
+    },
+    "blog": {
+        "latest": "Latest posts",
+        "text": "Explore fresh insights and updates from Limitless Club — featuring ideas, case studies, and practical tips from entrepreneurs, investors, and community leaders"
+    },
+    "people": {
+        "timurKudratov": {
+            "name": "Timur Kudratov",
+            "role": "Founder & CEO, Enlightened Minds"
+        },
+        "jonathanNichols": {
+            "name": "Jonathan Paul Nichols",
+            "role": "GP at Platinum Real Estate Fund"
+        },
+        "armandsMurnieks": {
+            "name": "Armands Murnieks",
+            "role": "Entrepreneur, Founder of GWC.inc"
+        },
+        "daryaVasilyeva": {
+            "name": "Darya Vasilyeva",
+            "role": "Founder, Get Vision & FD Capital"
+        },
+        "aliKassim": {
+            "name": "Ali Kassim",
+            "role": "Chief Advisor, UNDP"
+        },
+        "mohammedAlkaff": {
+            "name": "Mohammed Alkaff",
+            "role": "Co-founder, Islamic Coin"
+        },
+        "sergeiTsvetkov": {
+            "name": "Sergei Tsvetkov",
+            "role": "Vice President, Riyada Group"
+        },
+        "alexanderNikolaev": {
+            "name": "Alexander Nikolaev",
+            "role": "Partner, Veligera Capital"
+        },
+        "veronikaKolbekker": {
+            "name": "Veronika Kolbekker",
+            "role": "Founder, Sunoom Collection"
+        },
+        "yuliaStark": {
+            "name": "Yulia Stark",
+            "role": "President, European Women’s Association"
+        },
+        "derekHugenKamp": {
+            "name": "Derek Alexander John HugenKamp",
+            "role": "Chairman, Yalla Limited"
+        },
+        "fazilSheikh": {
+            "name": "Fazil Sheikh",
+            "role": "Group CEO & Founder, Maverick Business Academy London"
+        },
+        "anthonyPikok": {
+            "name": "Anthony Pikok",
+            "role": "Founder, Media World"
+        },
+        "lesyaSivak": {
+            "name": "Lesya Sivak",
+            "role": "General Director, Limitless Valley Realty Sochi"
+        },
+        "chadChawanda": {
+            "name": "Chad Chawanda",
+            "role": "Founder, Size Chunk Group"
+        },
+        "carloAlmeida": {
+            "name": "Carlo Almeida",
+            "role": "General Director, Fourstar Middle East"
+        },
+        "ahmedAlkoki": {
+            "name": "Ahmed Alkoki",
+            "role": "Co‑founder & Shareholder; Business Owner, Entrepreneur"
+        },
+        "marinaKorneva": {
+            "name": "Marina Korneva",
+            "role": "Strategic Consultant"
+        }
+    },
+    "common": {
+        "download": "Download",
+        "zipping": "Zipping",
+        "downloadAll": "Download all",
+        "showMore": "Show more",
+        "showLess": "Show less"
+    },
+    "hero": {
+        "badge": "Up to 20% off Elite Circle – use code",
+        "code": "START",
+        "buyNow": "Buy now",
+        "title": "Limitless Club",
+        "subtitle": "An exclusive community of entrepreneurs, investors, and leaders for exponential growth and boundless opportunity",
+        "ctaJoin": "Join the Club",
+        "ctaLearn": "Learn More"
+    },
+    "about": {
+        "why": "Why Join Limitless Club",
+        "text": "Enlightened Minds, founded in 2006, supports entrepreneurs, investors, and business owners across the Middle East. By connecting various business sectors, the company has built a network of resources for growth. Limitless Club emerged in response to the needs within this network — to foster ideas and collaboration."
+    },
+    "stats": {
+        "members": "Members",
+        "events": "Annual Events",
+        "partners": "Strategic Partners",
+        "capital": "Invested Capital"
+    },
+    "advisory": {
+        "title": "Advisory Board",
+        "text": "Use connections that open doors and build valuable partnerships for rapid growth. Our Board includes industry leaders, investors, and innovators."
+    },
+    "timeline": {
+        "title": "Your First 90 Days",
+        "tagline": "Select the subscription that fits your goals. Whether you're just starting out or scaling fast — there's a plan for every stage.",
+        "kickoff": {
+            "date": "Days 1–30",
+            "title": "Kickoff",
+            "desc": "Access to the private Telegram channel, weekly insights & market overviews. Introductory strategy session with an EMI specialist. First online networking mixer."
+        },
+        "network": {
+            "date": "Days 31–60",
+            "title": "Network Building",
+            "desc": "VIP dinner or masterclass with founders, investors & Board members. Curated off‑market deal invitations. Small thematic discussion groups (ESG, fintech, media, etc.)."
+        },
+        "deals": {
+            "date": "Days 61–90",
+            "title": "Deal Acceleration",
+            "desc": "One‑on‑one strategic session with FD Capital or experts. Invitation to a Private Pitch Session for feedback. Participation in business delegation events."
+        }
+    },
+    "tiers": {
+        "title": "Choose your plan",
+        "tagline": "Select the subscription that fits your goals. Whether you're just starting out or scaling fast — there's a plan for every stage.",
+        "labels": {
+            "mostPopular": "Most popular",
+            "selectPlan": "Select plan",
+            "yr": "yr",
+            "mo": "mo"
+        },
+        "founder": {
+            "name": "Founder Access",
+            "price": {
+                "monthly": "$15",
+                "annually": "$15"
+            },
+            "desc": "Active entrepreneurs and founders in the UAE seeking real connections and support.",
+            "features": [
+                "Private Telegram group with founders, investors & advisors",
+                "In‑person dinners, masterclasses & community meetups",
+                "Strategic sessions and consultations with EMI specialists",
+                "Discounted EMI services (company registration, GTM, PR, marketing, concierge)",
+                "Access to the Limitless Club business lounge (meeting rooms on request)"
+            ]
+        },
+        "elite": {
+            "name": "Elite Circle",
+            "price": {
+                "monthly": "$2 720",
+                "annually": "$2 723"
+            },
+            "desc": "Investors, family offices, holding companies & global business drivers.",
+            "features": [
+                "Direct access to off‑market investments & private deals",
+                "Strategic consultations with Timur and the EMI Board",
+                "Workspace at HQ (coworking, meeting rooms, VIP areas)",
+                "Exclusive investor dinners, confidential briefings & business events",
+                "Participation in international delegations & business tours"
+            ]
+        },
+        "strategic": {
+            "name": "Strategic Membership",
+            "price": {
+                "monthly": "On request",
+                "annually": "On request"
+            },
+            "desc": "Leaders shaping deal flow and driving the EMI ecosystem forward.",
+            "features": [
+                "Status as a member of EMI’s “think tank” powering our expansion",
+                "Priority entry to Private Pitch Sessions & personal strategy sessions",
+                "One‑on‑one consultations & bespoke terms with EMI teams and FD Capital"
+            ]
+        }
+    },
+    "testimonials": {
+        "title": "What our members say",
+        "desc": "Real stories from our members: how they level‑up their skills and reach their goals.",
+        "showMore": "Show more",
+        "showLess": "Show less",
+        "items": [
+            {
+                "body": "Joining Limitless Club transformed my business mindset – the exclusive masterclasses and peer network gave me clarity and confidence to scale.",
+                "author": {
+                    "name": "Erik Johansson",
+                    "handle": "erik_j"
+                }
+            },
+            {
+                "body": "Thanks to the Elite Circle’s private deal flow, I’ve secured investments I wouldn’t have found elsewhere. Truly next‑level access.",
+                "author": {
+                    "name": "Pierre Dubois",
+                    "handle": "pierre_d"
+                }
+            },
+            {
+                "body": "The Founder Access community helped me forge partnerships across the region – the in‑person dinners are invaluable.",
+                "author": {
+                    "name": "Emma Johansson",
+                    "handle": "emma_j"
+                }
+            },
+            {
+                "body": "Strategic Membership’s think‑tank sessions pushed our product roadmap forward faster than any consultation I’ve had before.",
+                "author": {
+                    "name": "Hans Müller",
+                    "handle": "hans_m"
+                }
+            },
+            {
+                "body": "The Limitless Club lounge at HQ is my go‑to workspace – top facilities and a community of high‑impact leaders.",
+                "author": {
+                    "name": "Sofia García",
+                    "handle": "sofia_g"
+                }
+            },
+            {
+                "body": "I closed three off‑market deals through contacts made at investor dinners. The network here is unmatched.",
+                "author": {
+                    "name": "John Smith",
+                    "handle": "john_s"
+                }
+            },
+            {
+                "body": "The cross‑border network opened doors to partnerships I never imagined.",
+                "author": {
+                    "name": "Lars Jensen",
+                    "handle": "lars_j"
+                }
+            },
+            {
+                "body": "The curated content library is a treasure trove for entrepreneurs.",
+                "author": {
+                    "name": "Clara Müller",
+                    "handle": "clara_m"
+                }
+            },
+            {
+                "body": "Networking events connect me with decision‑makers globally.",
+                "author": {
+                    "name": "David Smith",
+                    "handle": "david_s"
+                }
+            }
+        ]
+    },
+    "reviews": {
+        "title": "What Our Members Say",
+        "text": "Real stories from our members: how they improved their skills and achieved their goals."
+    },
+    "faq": {
+        "title": "Questions & Answers",
+        "text": "Answers to the most common questions about Limitless Club membership, features, and support.",
+        "items": [
+            {
+                "q": "Can I leave the club?",
+                "a": "Yes. You are free to leave at any time without any long‑term obligations."
+            },
+            {
+                "q": "Do you assist with business setup and registration?",
+                "a": "Absolutely. We provide full support for business setup, relocation, and market entry — including connections with trusted partners."
+            },
+            {
+                "q": "What if I’m not located in Dubai?",
+                "a": "Most benefits — online events, insights, networking — are fully available remotely. You remain an active part of the Limitless Club community from anywhere in the world."
+            },
+            {
+                "q": "What membership levels are available?",
+                "a": "We offer three tiers:\n• Digital Access — $15/month (online insights, open events, pitch eligibility)\n• Founder Access — 10 000 AED/year (dinners, masterclasses, EMI consultations, lounge access)\n• Elite Circle — price on request (off‑market deals, board‑level strategy, VIP workspace and events)"
+            },
+            {
+                "q": "How do I apply for membership?",
+                "a": "Submit our application form with your personal details, financial background, interest in the club, expected benefits and referrals. Applications are reviewed within 72 hours."
+            }
+        ]
+    },
+    "contact": {
+        "title": "Still Have Questions?",
+        "text": "Reach out to our team and get personalized guidance on joining Limitless Club, choosing your membership.",
+        "form": {
+            "firstName": "First name",
+            "lastName": "Last name",
+            "email": "Email",
+            "message": "Your message",
+            "agree": "By submitting this form, I agree to the processing of my personal data.",
+            "send": "Send Message",
+            "sending": "Sending..."
+        }
+    }
+}
